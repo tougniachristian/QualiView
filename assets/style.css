@@ -1,0 +1,60 @@
+/* ---- GLOBAL ---- */
+body {
+    background-color: #f8f9fa;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* ---- TITRES ---- */
+h1 {
+    text-align: center;
+    font-size: 2.5rem !important;
+    font-weight: 700 !important;
+    color: #004085 !important;
+    margin-bottom: 0.3em;
+}
+
+h2, h3 {
+    color: #0069d9 !important;
+    font-weight: 600 !important;
+}
+
+/* ---- LIGNE décorative sous le titre ---- */
+.stApp > header {
+    background: linear-gradient(90deg, #004085, #17a2b8);
+    padding: 0.5rem 1rem;
+}
+.stApp > header h1 {
+    color: white !important;
+    font-size: 2rem !important;
+}
+
+/* ---- BOUTONS ---- */
+.stButton button {
+    background: linear-gradient(90deg, #0069d9, #17a2b8);
+    color: white;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 0.6em 1.2em;
+    border: none;
+    transition: all 0.3s ease-in-out;
+}
+.stButton button:hover {
+    background: linear-gradient(90deg, #0056b3, #138496);
+    transform: scale(1.03);
+}
+
+/* ---- POPUP / POPOVER ---- */
+[data-testid="stPopoverContent"] {
+    background: #f1faff !important;
+    border: 1px solid #cce5ff !important;
+    border-radius: 12px !important;
+    padding: 1rem;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ---- TABLEAU ---- */
+[data-testid="stDataFrame"] {
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    border: 1px solid #dee2e6;
+}
